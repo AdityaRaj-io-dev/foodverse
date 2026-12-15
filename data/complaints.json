@@ -1,0 +1,30 @@
+[
+  {
+    "complaint_id": "CMP-2026-1001",
+    "student_id": "STU-1001",
+    "student_name": "Garvit Sharma",
+    "college_id": "2024CS101",
+    "room_number": "B-204",
+    "category": "Food quantity",
+    "description": "Evening tea cups were half-filled around 6:00 PM yesterday.",
+    "images": [],
+    "status": "Resolved",
+    "admin_response": "Staff briefed to ensure full servings throughout the entire snacks slot.",
+    "created_at": "2026-12-13T04:05:28.800Z",
+    "updated_at": "2026-12-13T16:05:28.800Z"
+  },
+  {
+    "complaint_id": "CMP-2026-1002",
+    "student_id": "STU-1003",
+    "student_name": "Rohan Kulkarni",
+    "college_id": "2024ME103",
+    "room_number": "A-312",
+    "category": "Hygiene",
+    "description": "Tray drying rack near Counter 1 needs cleaning more frequently.",
+    "images": [],
+    "status": "Under Review",
+    "admin_response": "Assigned sanitation team to inspect and sanitize every 2 hours.",
+    "created_at": "2026-12-13T22:05:28.800Z",
+    "updated_at": "2026-12-14T02:05:28.800Z"
+  }
+]

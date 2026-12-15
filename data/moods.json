@@ -1,0 +1,29 @@
+[
+  {
+    "mood_id": "MOD-1001",
+    "student_id": "STU-1001",
+    "meal": "Breakfast",
+    "date": "2026-12-14",
+    "mood": "loved",
+    "created_at": "2026-12-14T05:05:28.665Z",
+    "updated_at": "2026-12-14T05:05:28.665Z"
+  },
+  {
+    "mood_id": "MOD-1002",
+    "student_id": "STU-1002",
+    "meal": "Breakfast",
+    "date": "2026-12-14",
+    "mood": "loved",
+    "created_at": "2026-12-14T06:05:28.665Z",
+    "updated_at": "2026-12-14T06:05:28.665Z"
+  },
+  {
+    "mood_id": "MOD-1003",
+    "student_id": "STU-1003",
+    "meal": "Lunch",
+    "date": "2026-12-14",
+    "mood": "okay",
+    "created_at": "2026-12-14T07:05:28.665Z",
+    "updated_at": "2026-12-14T07:05:28.665Z"
+  }
+]

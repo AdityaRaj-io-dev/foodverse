@@ -1,0 +1,27 @@
+[
+  {
+    "college_id": "2024CS104",
+    "name": "Priya Nair",
+    "phone_number": "9876501234",
+    "room_number": "G-205",
+    "hostel_block": "Block G",
+    "claimed": true,
+    "claimed_at": "2026-12-14T08:57:15.891Z"
+  },
+  {
+    "college_id": "2024IT105",
+    "name": "Kabir Mehta",
+    "phone_number": "9811002233",
+    "room_number": "B-114",
+    "hostel_block": "Block B",
+    "claimed": false
+  },
+  {
+    "college_id": "2024EE106",
+    "name": "Sneha Joshi",
+    "phone_number": "9765001122",
+    "room_number": "G-302",
+    "hostel_block": "Block G",
+    "claimed": false
+  }
+]

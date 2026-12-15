@@ -1,0 +1,32 @@
+[
+  {
+    "request_id": "REQ-1001",
+    "student_id": "STU-1001",
+    "student_name": "Garvit Sharma",
+    "college_id": "2024CS101",
+    "room_number": "B-204",
+    "meal": "Lunch",
+    "date": "2026-12-14",
+    "expected_arrival_time": "02:45 PM",
+    "message": "Please save my lunch today. I have an important lab class and will arrive late.",
+    "status": "Approved",
+    "admin_note": "Kept aside in hot case at Counter 2.",
+    "created_at": "2026-12-14T04:05:28.800Z",
+    "updated_at": "2026-12-14T05:05:28.800Z"
+  },
+  {
+    "request_id": "REQ-1002",
+    "student_id": "STU-1002",
+    "student_name": "Ananya Verma",
+    "college_id": "2024EC102",
+    "room_number": "G-108",
+    "meal": "Dinner",
+    "date": "2026-12-14",
+    "expected_arrival_time": "09:50 PM",
+    "message": "Bus returning from workshop is delayed. Kindly keep dinner packed.",
+    "status": "Pending",
+    "admin_note": "",
+    "created_at": "2026-12-14T07:05:28.800Z",
+    "updated_at": "2026-12-14T07:05:28.800Z"
+  }
+]

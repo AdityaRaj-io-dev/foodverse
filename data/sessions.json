@@ -1,0 +1,18 @@
+[
+  {
+    "token": "a26d5ab990354846f335e42d5a2c01c21998c9b8db123650bcf0489da4d3d77b",
+    "user_id": "ADM-001",
+    "role": "admin",
+    "remember_me": true,
+    "created_at": "2026-12-14T08:59:53.768Z",
+    "expires_at": "2026-12-28T08:59:53.768Z"
+  },
+  {
+    "token": "8e93e71f3c1c88438ecd2b77856103f2350dae0f13cb66f9cece05424329a0c9",
+    "user_id": "STU-86D39A",
+    "role": "student",
+    "remember_me": true,
+    "created_at": "2026-12-14T17:36:06.779Z",
+    "expires_at": "2026-12-28T17:36:06.779Z"
+  }
+]

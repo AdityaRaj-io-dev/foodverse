@@ -1,0 +1,934 @@
+{
+  "timings": {
+    "Breakfast": "07:30 AM - 09:30 AM",
+    "Lunch": "12:00 PM - 02:30 PM",
+    "Snacks": "04:30 PM - 06:30 PM",
+    "Dinner": "07:30 PM - 09:30 PM"
+  },
+  "days": {
+    "Monday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "Hot Kulcha served fresh from the tandoor",
+        "items": [
+          {
+            "item_id": "mon-b-1",
+            "name": "Kulcha",
+            "category": "Hot Breakfast",
+            "description": "Soft oven-baked stuffed kulcha",
+            "image": ""
+          },
+          {
+            "item_id": "mon-b-2",
+            "name": "Chole",
+            "category": "Accompaniment",
+            "description": "Spiced chickpea curry",
+            "image": ""
+          },
+          {
+            "item_id": "mon-b-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Fresh brewed masala chai",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:30PM - 01:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "mon-l-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Whole wheat phulka chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "mon-l-2",
+            "name": "Aloo Methi",
+            "category": "Veg",
+            "description": "Fenugreek leaves sautéed with diced potatoes",
+            "image": ""
+          },
+          {
+            "item_id": "mon-l-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed long-grain white rice",
+            "image": ""
+          },
+          {
+            "item_id": "mon-l-4",
+            "name": "Chana Dal",
+            "category": "Dal",
+            "description": "Tempered split Bengal gram dal",
+            "image": ""
+          },
+          {
+            "item_id": "mon-l-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Fresh cucumber-onion salad and mango pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "05:00PM - 06:00PM",
+        "special_note": "Freshly fried samosas served at 4:30 PM sharp",
+        "items": [
+          {
+            "item_id": "mon-s-1",
+            "name": "Samosa",
+            "category": "Snacks",
+            "description": "Crispy spiced potato-filled pastry",
+            "image": ""
+          },
+          {
+            "item_id": "mon-s-2",
+            "name": "Imli Ki Chutney",
+            "category": "Accompaniment",
+            "description": "Sweet & tangy tamarind chutney",
+            "image": ""
+          },
+          {
+            "item_id": "mon-s-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Hot evening chai",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "8:00PM - 09:00PM",
+        "special_note": "Soup will be served from next week",
+        "items": [
+          {
+            "item_id": "mon-d-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Soft wheat chapathis",
+            "image": ""
+          },
+          {
+            "item_id": "mon-d-2",
+            "name": "Lauki Kofta",
+            "category": "Veg",
+            "description": "Bottle gourd dumplings in rich tomato gravy",
+            "image": ""
+          },
+          {
+            "item_id": "mon-d-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "mon-d-4",
+            "name": "Mix Daal",
+            "category": "Dal",
+            "description": "Slow-simmered five-lentil tadka dal",
+            "image": ""
+          },
+          {
+            "item_id": "mon-d-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Green salad & mixed pickle",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Tuesday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "tue-b-1",
+            "name": "Dal Paratha",
+            "category": "Hot Breakfast",
+            "description": "Pan-roasted lentil stuffed paratha",
+            "image": ""
+          },
+          {
+            "item_id": "tue-b-2",
+            "name": "Green Chutney",
+            "category": "Accompaniment",
+            "description": "Mint and coriander chutney",
+            "image": ""
+          },
+          {
+            "item_id": "tue-b-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Hot milk tea",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "tue-l-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Whole wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "tue-l-2",
+            "name": "Aloo Gobi (Dry)",
+            "category": "Veg",
+            "description": "Roasted cauliflower and potato sabzi",
+            "image": ""
+          },
+          {
+            "item_id": "tue-l-3",
+            "name": "Jeera Rice",
+            "category": "Rice",
+            "description": "Cumin-tempered basmati rice",
+            "image": ""
+          },
+          {
+            "item_id": "tue-l-4",
+            "name": "Mix Dal",
+            "category": "Dal",
+            "description": "Yellow and black lentil tadka",
+            "image": ""
+          },
+          {
+            "item_id": "tue-l-5",
+            "name": "Onion Salad & Pickle",
+            "category": "Sides",
+            "description": "Sliced onions with lemon and pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "tue-s-1",
+            "name": "Soya Cutlet",
+            "category": "Snacks",
+            "description": "Crispy protein-rich soya vegetable patties",
+            "image": ""
+          },
+          {
+            "item_id": "tue-s-2",
+            "name": "Ketchup",
+            "category": "Accompaniment",
+            "description": "Tomato ketchup",
+            "image": ""
+          },
+          {
+            "item_id": "tue-s-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Evening tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "Sweet treat: Kheer / Halwa included!",
+        "items": [
+          {
+            "item_id": "tue-d-1",
+            "name": "Poori",
+            "category": "Indian Bread",
+            "description": "Puffed golden whole wheat poori",
+            "image": ""
+          },
+          {
+            "item_id": "tue-d-2",
+            "name": "Chola",
+            "category": "Veg",
+            "description": "Punjabi-style chickpea curry",
+            "image": ""
+          },
+          {
+            "item_id": "tue-d-3",
+            "name": "Jeera Rice",
+            "category": "Rice",
+            "description": "Fragrant cumin rice",
+            "image": ""
+          },
+          {
+            "item_id": "tue-d-4",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Fresh salad and pickle",
+            "image": ""
+          },
+          {
+            "item_id": "tue-d-5",
+            "name": "Kheer / Halwa",
+            "category": "Dessert",
+            "description": "Traditional creamy rice kheer or suji halwa",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Wednesday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "wed-b-1",
+            "name": "Pav Bhaji",
+            "category": "Hot Breakfast",
+            "description": "Buttered pav with spiced mixed vegetable bhaji",
+            "image": ""
+          },
+          {
+            "item_id": "wed-b-2",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Hot morning chai",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "wed-l-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Freshly made chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "wed-l-2",
+            "name": "Aloo Baigan Ki Subji",
+            "category": "Veg",
+            "description": "Homestyle brinjal and potato curry",
+            "image": ""
+          },
+          {
+            "item_id": "wed-l-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed white rice",
+            "image": ""
+          },
+          {
+            "item_id": "wed-l-4",
+            "name": "Rajma",
+            "category": "Dal",
+            "description": "Slow-cooked red kidney beans curry",
+            "image": ""
+          },
+          {
+            "item_id": "wed-l-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Fresh salad and pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "wed-s-1",
+            "name": "Veg Macaroni",
+            "category": "Snacks",
+            "description": "Indian-style masala macaroni with veggies",
+            "image": ""
+          },
+          {
+            "item_id": "wed-s-2",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Evening tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "wed-d-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Soft wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "wed-d-2",
+            "name": "Mix Veg Curry",
+            "category": "Veg",
+            "description": "Seasonal vegetables in mild spiced gravy",
+            "image": ""
+          },
+          {
+            "item_id": "wed-d-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "wed-d-4",
+            "name": "Dal Makhni",
+            "category": "Dal",
+            "description": "Creamy slow-simmered black lentils",
+            "image": ""
+          },
+          {
+            "item_id": "wed-d-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Green salad and pickle",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Thursday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "thu-b-1",
+            "name": "Cheela",
+            "category": "Hot Breakfast",
+            "description": "Savory besan gram-flour pancakes with herbs",
+            "image": ""
+          },
+          {
+            "item_id": "thu-b-2",
+            "name": "Green Chutney",
+            "category": "Accompaniment",
+            "description": "Fresh mint-coriander chutney",
+            "image": ""
+          },
+          {
+            "item_id": "thu-b-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Morning tea",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "thu-l-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "thu-l-2",
+            "name": "Aloo Jeera",
+            "category": "Veg",
+            "description": "Cumin-roasted baby potatoes",
+            "image": ""
+          },
+          {
+            "item_id": "thu-l-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed white rice",
+            "image": ""
+          },
+          {
+            "item_id": "thu-l-4",
+            "name": "Kadi Pakoda",
+            "category": "Dal",
+            "description": "Tangy yogurt curry with gram-flour fritters",
+            "image": ""
+          },
+          {
+            "item_id": "thu-l-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Salad and pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "thu-s-1",
+            "name": "Bread Pakoda",
+            "category": "Snacks",
+            "description": "Crispy gram-flour battered stuffed bread fritters",
+            "image": ""
+          },
+          {
+            "item_id": "thu-s-2",
+            "name": "Green Chutney",
+            "category": "Accompaniment",
+            "description": "Mint chutney",
+            "image": ""
+          },
+          {
+            "item_id": "thu-s-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Hot tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "Special Thursday Paneer Dinner!",
+        "items": [
+          {
+            "item_id": "thu-d-1",
+            "name": "Tandoori Roti",
+            "category": "Indian Bread",
+            "description": "Clay-oven baked tandoori roti",
+            "image": ""
+          },
+          {
+            "item_id": "thu-d-2",
+            "name": "Kadai Paneer",
+            "category": "Veg",
+            "description": "Cottage cheese cubes tossed with bell peppers & spices",
+            "image": "/uploads/menu/kadai-paneer.webp"
+          },
+          {
+            "item_id": "thu-d-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "thu-d-4",
+            "name": "Mix Dal",
+            "category": "Dal",
+            "description": "Tempered mixed lentils",
+            "image": ""
+          },
+          {
+            "item_id": "thu-d-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Onion salad & pickle",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Friday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "fri-b-1",
+            "name": "Aloo Paratha",
+            "category": "Hot Breakfast",
+            "description": "Stuffed spiced potato paratha with butter",
+            "image": ""
+          },
+          {
+            "item_id": "fri-b-2",
+            "name": "Curd",
+            "category": "Accompaniment",
+            "description": "Fresh chilled plain curd",
+            "image": ""
+          },
+          {
+            "item_id": "fri-b-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Morning tea",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "Friday Biryani Special",
+        "items": [
+          {
+            "item_id": "fri-l-1",
+            "name": "Veg Biryani / Veg Pulao",
+            "category": "Rice",
+            "description": "Aromatic spiced basmati rice with mixed veggies",
+            "image": ""
+          },
+          {
+            "item_id": "fri-l-2",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Plain steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "fri-l-3",
+            "name": "Boondi Raita",
+            "category": "Accompaniment",
+            "description": "Roasted cumin yogurt with crispy boondi",
+            "image": ""
+          },
+          {
+            "item_id": "fri-l-4",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Fresh salad & pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "fri-s-1",
+            "name": "Chowmein",
+            "category": "Snacks",
+            "description": "Wok-tossed vegetable hakka noodles",
+            "image": ""
+          },
+          {
+            "item_id": "fri-s-2",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Evening tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "fri-d-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Soft wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "fri-d-2",
+            "name": "Aloo Palak",
+            "category": "Veg",
+            "description": "Spinach puree simmered with potatoes",
+            "image": ""
+          },
+          {
+            "item_id": "fri-d-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed white rice",
+            "image": ""
+          },
+          {
+            "item_id": "fri-d-4",
+            "name": "Punjabi Dal",
+            "category": "Dal",
+            "description": "Rich garlic-tadka Punjabi dal",
+            "image": ""
+          },
+          {
+            "item_id": "fri-d-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Salad & pickle",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Saturday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "sat-b-1",
+            "name": "Puri / Idli",
+            "category": "Hot Breakfast",
+            "description": "Steamed soft idlis or golden puffed puris",
+            "image": ""
+          },
+          {
+            "item_id": "sat-b-2",
+            "name": "Aloo Ki Subji / Sambar & Chutney",
+            "category": "Accompaniment",
+            "description": "Homestyle aloo sabzi with sambar & coconut chutney",
+            "image": ""
+          },
+          {
+            "item_id": "sat-b-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Morning tea",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "sat-l-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "sat-l-2",
+            "name": "Mix Veg Curry with Mushroom",
+            "category": "Veg",
+            "description": "Rich curry with button mushrooms & veggies",
+            "image": ""
+          },
+          {
+            "item_id": "sat-l-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed white rice",
+            "image": ""
+          },
+          {
+            "item_id": "sat-l-4",
+            "name": "Lal Masoor Dal",
+            "category": "Dal",
+            "description": "Red lentil tadka dal",
+            "image": ""
+          },
+          {
+            "item_id": "sat-l-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Fresh salad & pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "sat-s-1",
+            "name": "Veg Sandwich",
+            "category": "Snacks",
+            "description": "Toasted vegetable sandwich with mint spread",
+            "image": ""
+          },
+          {
+            "item_id": "sat-s-2",
+            "name": "Ketchup",
+            "category": "Accompaniment",
+            "description": "Tomato ketchup",
+            "image": ""
+          },
+          {
+            "item_id": "sat-s-3",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Evening tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "Indo-Chinese Saturday Night Special",
+        "items": [
+          {
+            "item_id": "sat-d-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "sat-d-2",
+            "name": "Aloo Mattar",
+            "category": "Veg",
+            "description": "Green peas & potato gravy",
+            "image": ""
+          },
+          {
+            "item_id": "sat-d-3",
+            "name": "Veg Fried Rice",
+            "category": "Rice",
+            "description": "Stir-fried vegetable rice",
+            "image": ""
+          },
+          {
+            "item_id": "sat-d-4",
+            "name": "Veg Manchurian",
+            "category": "Veg",
+            "description": "Crispy vegetable dumplings in savory Manchurian sauce",
+            "image": ""
+          }
+        ]
+      }
+    },
+    "Sunday": {
+      "Breakfast": {
+        "timing": "07:30 AM - 09:30 AM",
+        "special_note": "",
+        "items": [
+          {
+            "item_id": "sun-b-1",
+            "name": "Aloo Bread Sandwich / Poha",
+            "category": "Hot Breakfast",
+            "description": "Spiced potato sandwich or flattened rice poha with peanuts",
+            "image": ""
+          },
+          {
+            "item_id": "sun-b-2",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Hot Sunday morning tea",
+            "image": ""
+          }
+        ]
+      },
+      "Lunch": {
+        "timing": "12:00 PM - 02:30 PM",
+        "special_note": "Sunday Chole Bhature Feast!",
+        "items": [
+          {
+            "item_id": "sun-l-1",
+            "name": "Bhature",
+            "category": "Indian Bread",
+            "description": "Fluffy golden fried leavened bhature",
+            "image": "/uploads/menu/chole-bhature.webp"
+          },
+          {
+            "item_id": "sun-l-2",
+            "name": "Chole",
+            "category": "Veg",
+            "description": "Tangy Amritsari spiced chickpeas",
+            "image": ""
+          },
+          {
+            "item_id": "sun-l-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "sun-l-4",
+            "name": "Boondi Raitha & Fried Mirchi",
+            "category": "Accompaniment",
+            "description": "Spiced yogurt raita with salted green chilies",
+            "image": ""
+          },
+          {
+            "item_id": "sun-l-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Onion rings & pickle",
+            "image": ""
+          }
+        ]
+      },
+      "Snacks": {
+        "timing": "04:30 PM - 06:30 PM",
+        "special_note": "Sunday Panipuri Counter Open!",
+        "items": [
+          {
+            "item_id": "sun-s-1",
+            "name": "Panipuri",
+            "category": "Snacks",
+            "description": "Crispy puris with spicy mint pani and potato-chickpea filling",
+            "image": ""
+          },
+          {
+            "item_id": "sun-s-2",
+            "name": "Tea",
+            "category": "Beverage",
+            "description": "Evening tea",
+            "image": ""
+          }
+        ]
+      },
+      "Dinner": {
+        "timing": "07:30 PM - 09:30 PM",
+        "special_note": "Sunday Dessert: Hot Gulab Jamun",
+        "items": [
+          {
+            "item_id": "sun-d-1",
+            "name": "Chapathi",
+            "category": "Indian Bread",
+            "description": "Soft wheat chapathi",
+            "image": ""
+          },
+          {
+            "item_id": "sun-d-2",
+            "name": "Aloo Gobi Gravy",
+            "category": "Veg",
+            "description": "Cauliflower & potatoes in spiced onion-tomato gravy",
+            "image": ""
+          },
+          {
+            "item_id": "sun-d-3",
+            "name": "Cooked Rice",
+            "category": "Rice",
+            "description": "Steamed rice",
+            "image": ""
+          },
+          {
+            "item_id": "sun-d-4",
+            "name": "Arahar Ki Dal",
+            "category": "Dal",
+            "description": "Yellow pigeon pea dal with ghee tadka",
+            "image": ""
+          },
+          {
+            "item_id": "sun-d-5",
+            "name": "Salad & Pickle",
+            "category": "Sides",
+            "description": "Salad & pickle",
+            "image": ""
+          },
+          {
+            "item_id": "sun-d-6",
+            "name": "Gulab Jamun",
+            "category": "Dessert",
+            "description": "Warm cardamom-scented khoya dumplings in sugar syrup",
+            "image": ""
+          }
+        ]
+      }
+    }
+  }
+}

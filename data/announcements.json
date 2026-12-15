@@ -1,0 +1,18 @@
+[
+  {
+    "announcement_id": "ANN-1001",
+    "title": "Winter Soup Counter Starting Next Week",
+    "message": "Soup will be served from next week during dinner hours (7:30 PM – 9:30 PM).",
+    "priority": "highlight",
+    "created_by": "Mess Supervisor",
+    "created_at": "2026-12-14T03:05:28.800Z"
+  },
+  {
+    "announcement_id": "ANN-1002",
+    "title": "Evening Snacks Timing Reminder",
+    "message": "Please collect snacks before 6:30 PM. Late meal save requests must be submitted at least 1 hour prior.",
+    "priority": "normal",
+    "created_by": "Mess Supervisor",
+    "created_at": "2026-12-13T12:05:28.800Z"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "student_id": "STU-86D39A",
+    "name": "Aditya",
+    "college_id": "260056",
+    "phone_number": "9586968545",
+    "password_hash": "$2b$12$rhFC.Y68EvOGV.3t16lcpuoCWTy3NsKGBOpHaVyTPY9rWHiIVZsIG",
+    "room_number": "16",
+    "hostel_block": "A",
+    "avatar_url": "",
+    "role": "student",
+    "disabled": false,
+    "created_at": "2026-12-14T17:35:48.930Z"
+  },
+  {
+    "student_id": "STU-9412F8",
+    "name": "Priya Nair",
+    "college_id": "2024CS104",
+    "phone_number": "9876501234",
+    "password_hash": "$2b$10$hniXeSSN0rKNq2fYRKkroOQ4pcxHMXQzdNZ0JH/DfDf8XU3NFVjom",
+    "room_number": "G-205",
+    "hostel_block": "Block G",
+    "avatar_url": "",
+    "role": "student",
+    "disabled": false,
+    "created_at": "2026-12-14T08:57:15.891Z"
+  },
+  {
+    "student_id": "STU-1001",
+    "name": "Garvit Sharma",
+    "college_id": "2024CS101",
+    "phone_number": "+91 9876543210",
+    "password_hash": "$2b$10$vLMYhHrdfDx9xC.DYMhv3uuIKZ/8kmrG1HqW/2nelIWITI5sgHeOu",
+    "room_number": "B-204",
+    "hostel_block": "Block B",
+    "avatar_url": "",
+    "role": "student",
+    "disabled": false,
+    "created_at": "2026-08-01T08:00:00.000Z"
+  },
+  {
+    "student_id": "STU-1002",
+    "name": "Ananya Verma",
+    "college_id": "2024EC102",
+    "phone_number": "+91 9811223344",
+    "password_hash": "$2b$10$vLMYhHrdfDx9xC.DYMhv3uuIKZ/8kmrG1HqW/2nelIWITI5sgHeOu",
+    "room_number": "G-108",
+    "hostel_block": "Block G",
+    "avatar_url": "",
+    "role": "student",
+    "disabled": false,
+    "created_at": "2026-08-02T09:15:00.000Z"
+  },
+  {
+    "student_id": "STU-1003",
+    "name": "Rohan Kulkarni",
+    "college_id": "2024ME103",
+    "phone_number": "+91 9765432109",
+    "password_hash": "$2b$10$vLMYhHrdfDx9xC.DYMhv3uuIKZ/8kmrG1HqW/2nelIWITI5sgHeOu",
+    "room_number": "A-312",
+    "hostel_block": "Block A",
+    "avatar_url": "",
+    "role": "student",
+    "disabled": false,
+    "created_at": "2026-08-03T10:30:00.000Z"
+  }
+]
